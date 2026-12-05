@@ -97,5 +97,5 @@ it.
 
 ## License
 
-MIT. Files derived from the Omarchy shell are, © David Heinemeier Hansson,
+MIT. Files derived from the Omarchy shell are © David Heinemeier Hansson,
 also under the MIT license. See [LICENSE](LICENSE).
