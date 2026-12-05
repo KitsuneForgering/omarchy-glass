@@ -87,17 +87,15 @@ them to `omarchy-menu toggle`.
 Run the menu model's unit and regression tests with `npm test`. They use
 Node.js built-in test runner and need no installed packages.
 
-`Bar.qml`, `Menu.qml`, `MenuButton.qml`, `BarModel.js` and `MenuModel.js` are
-generated from the Omarchy shell sources by
-[Widget on Glass](https://github.com/KitsuneForgering/Widget-on-glass)
-(`integrations/marketplace/build.py`), which applies the same tested glass
-patches as its full-shell installer. Edit the generator rather than these files.
-The full installer is the way to put glass on every shell surface.
+`Bar.qml`, `Menu.qml`, `MenuButton.qml`, `BarModel.js` and `MenuModel.js`
+started as copies of the Omarchy shell sources with the glass patches applied.
+They are now maintained by hand in this repository. The plugin covers the bar
+and the menu; other shell surfaces keep their stock look.
 
 This is an approximation inspired by Apple's Liquid Glass, not a reproduction of
 it.
 
 ## License
 
-MIT. The generated files are derived from Omarchy, © David Heinemeier Hansson,
+MIT. Files derived from the Omarchy shell are, © David Heinemeier Hansson,
 also under the MIT license. See [LICENSE](LICENSE).
